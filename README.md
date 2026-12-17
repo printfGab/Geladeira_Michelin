@@ -24,7 +24,8 @@ Para rodar o aplicativo localmente no seu dispositivo
     Ao abrir o aplicativo, o usuario encontra a tela de acesso. e possivel entrar utilizando Usuario e Senha, autenticar rapidamente via Biometria ou clicar em "Cadastre-se" para criar uma nova conta.
 
 <!-- 1. Tela de Login -->
-![Tela de Login](./assets/Screenshot_20261216_171943_Geladeira%20Michelin.jpg)
+![Tela de Login](<img src="./assets/Screenshot_20261216_171943_Geladeira%20Michelin.jpg" alt="Tela de Login" width="250" />
+)
 
 2. Navegacao Principal
     Apos o login, o aplicativo exibe uma saudacao personalizada no topo e um menu de abas para navegar entre as tres areas principais: Buscar, Salvas e Conta.
