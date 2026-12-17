@@ -1,0 +1,73 @@
+# Geladeira Michelin 
+
+O MasterChef na sua geladeira
+Um aplicativo mobile desenvolvido para ajudar voce a encontrar receitas com base nos ingredientes que ja tem em casa, com traducao automatica, narracao de voz e timer de cozimento integrado.
+
+---
+
+## Como Executar o Projeto
+
+Para rodar o aplicativo localmente no seu dispositivo
+
+1. https://expo.dev/artifacts/eas/vMcsXQdLQI8TDkWVSfv_T_4maUXwHmZbdQXTcRXF4pc.apk
+    acesse este link referente a instalacao do aplicativo no seu dispositivo.
+    Apos instalado, acesse o aplicativo.
+
+2. https://github.com/printfGab/Geladeira_Michelin
+    link referente ao repositorio no github, contendo todo o escopo do trabalho.
+
+
+# Guia de Usabilidade e Fluxo do Aplicativo
+    Abaixo esta o passo a passo de todas as telas e funcionalidades do Geladeira Michelin:
+
+1. Autenticacao (Login e Cadastro)
+    Ao abrir o aplicativo, o usuario encontra a tela de acesso. e possivel entrar utilizando Usuario e Senha, autenticar rapidamente via Biometria ou clicar em "Cadastre-se" para criar uma nova conta.
+
+<!-- 1. Tela de Login -->
+![Tela de Login](./assets/Screenshot_20261216_171943_Geladeira%20Michelin.jpg)
+
+2. Navegacao Principal
+    Apos o login, o aplicativo exibe uma saudacao personalizada no topo e um menu de abas para navegar entre as tres areas principais: Buscar, Salvas e Conta.
+
+    Aba Buscar (Inicial): Onde o usuario informa os ingredientes disponiveis para procurar receitas.
+
+    Aba Salvas: Exibe a lista de receitas favoritadas pelo usuario para acesso rapido.
+
+    Aba Conta: Permite gerenciar os dados do usuario conectado (Editar Usuario e Senha), fazer 
+    logout (Sair da Conta) ou excluir o perfil (Apagar Conta).
+
+<!-- 2. Navegação Principal -->
+![Tela Inicial - Buscar](./assets/Screenshot_20261216_171953_Geladeira%20Michelin.jpg)
+![Aba de Receitas Salvas](./assets/Screenshot_20261216_171957_Geladeira%20Michelin.jpg)
+![Aba Minha Conta](./assets/Screenshot_20261216_172000_Geladeira%20Michelin.jpg)
+
+3. Adicionando Ingredientes e Buscando Receitas
+    Na aba Buscar, digite um ingrediente por vez em portugues (ex.: frango, batata) e toque no botao + Add. Os ingredientes adicionados aparecem como etiquetas logo abaixo (com icone de lixeira para remover, se necessario). Quando terminar, toque em Buscar Receitas.
+    
+    O aplicativo faz a busca e exibe os resultados encontrados (inclusive compatibilidades parciais, traduzindo os termos automaticamente para a API). Basta tocar em uma receita para abri-la.
+
+<!-- 3. Adicionando Ingredientes e Buscando Receitas -->
+![Adicionando Ingredientes](./assets/Screenshot_20261216_172012_Geladeira%20Michelin.jpg)
+![Resultados da Busca](./assets/Screenshot_20261216_172019_Geladeira%20Michelin.jpg)
+
+4. Visualizacao da Receita, Narracao e Timer
+    Ao selecionar uma receita, ela e traduzida e exibida com foto, titulo e duas funcoes praticas de cozinha:
+    Narrar: Le o modo de preparo em voz alta para voce cozinhar sem precisar tocar na tela.
+
+    Salvar: Adiciona a receita a sua aba de favoritas.
+
+    Timer de Cozimento: Defina o tempo desejado em minutos e toque em Iniciar para cronometrar o preparo diretamente no app.
+
+    Role a tela para acompanhar todo o Modo de Preparo detalhado em portugues.
+
+<!-- 4. Visualização da Receita, Narração e Timer -->
+![Detalhes da Receita e Timer](./assets/Screenshot_20261216_172040_Geladeira%20Michelin.jpg)
+![Modo de Preparo](./assets/Screenshot_20261216_172045_Geladeira%20Michelin.jpg)
+
+5. Salvando e Acessando Receitas Favoritas
+    Ao tocar em Salvar, o aplicativo exibe um alerta confirmando que a receita foi adicionada com sucesso.
+    Depois, basta retornar a aba Salvas para encontrar a nova receita listada e pronta para ser aberta e narrada a qualquer momento.
+   
+<!-- 5. Salvando e Acessando Receitas Favoritas -->
+![Confirmação de Receita Salva](./assets/Screenshot_20261216_172054_Geladeira%20Michelin.jpg)
+![Lista Atualizada de Receitas Salvas](./assets/Screenshot_20261216_172058_Geladeira%20Michelin.jpg)
