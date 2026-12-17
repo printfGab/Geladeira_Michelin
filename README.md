@@ -71,3 +71,22 @@ Tela de Login<img src="./assets/Screenshot_20261216_171943_Geladeira%20Michelin.
 <!-- 5. Salvando e Acessando Receitas Favoritas -->
 <img src="./assets/Screenshot_20261216_172054_Geladeira%20Michelin.jpg" alt="Confirmação de Receita Salva" width="250" />
 <img src="./assets/Screenshot_20261216_172058_Geladeira%20Michelin.jpg" alt="Lista Atualizada de Receitas Salvas" width="250" />
+
+
+# APIs Utilizadas
+
+    APIs Externas no App.js
+    TheMealDB API (themealdb.com):
+
+    Endpoints usados: filter.php?i=... (para buscar receitas a partir dos ingredientes) e lookup.php?i=... (para carregar os detalhes completos da receita selecionada, como foto, categoria e modo de preparo).
+
+    Utilidade no app: fornece o catalogo de receitas com base nos ingredientes informados pelo usuario e os detalhes de cada prato.
+
+    MyMemory Translation API (api.mymemory.translated.net):
+
+    Endpoint usado: get?q=...&langpair=... (com pares pt|en e en|pt).
+
+    Utilidade no app: traduz os ingredientes digitados em portugues para ingles na busca de receitas e traduz o titulo, a categoria e o modo de preparo das receitas do ingles para o portugues.
+
+    Backend / Banco de Dados 
+    Supabase (./supabase): utilizado para cadastro, login, atualizacao e exclusao de contas na tabela usuario, alem de persistir e vincular receitas salvas nas tabelas receita e usuario_receita.
