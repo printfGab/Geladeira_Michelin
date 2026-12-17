@@ -24,8 +24,7 @@ Para rodar o aplicativo localmente no seu dispositivo
     Ao abrir o aplicativo, o usuario encontra a tela de acesso. e possivel entrar utilizando Usuario e Senha, autenticar rapidamente via Biometria ou clicar em "Cadastre-se" para criar uma nova conta.
 
 <!-- 1. Tela de Login -->
-![Tela de Login](<img src="./assets/Screenshot_20261216_171943_Geladeira%20Michelin.jpg" alt="Tela de Login" width="250" />
-)
+Tela de Login<img src="./assets/Screenshot_20261216_171943_Geladeira%20Michelin.jpg" alt="Tela de Login" width="250" />
 
 2. Navegacao Principal
     Apos o login, o aplicativo exibe uma saudacao personalizada no topo e um menu de abas para navegar entre as tres areas principais: Buscar, Salvas e Conta.
@@ -38,9 +37,9 @@ Para rodar o aplicativo localmente no seu dispositivo
     logout (Sair da Conta) ou excluir o perfil (Apagar Conta).
 
 <!-- 2. Navegação Principal -->
-![Tela Inicial - Buscar](./assets/Screenshot_20261216_171953_Geladeira%20Michelin.jpg)
-![Aba de Receitas Salvas](./assets/Screenshot_20261216_171957_Geladeira%20Michelin.jpg)
-![Aba Minha Conta](./assets/Screenshot_20261216_172000_Geladeira%20Michelin.jpg)
+<img src="./assets/Screenshot_20261216_171953_Geladeira%20Michelin.jpg" alt="Tela Inicial - Buscar" width="250" />
+<img src="./assets/Screenshot_20261216_171957_Geladeira%20Michelin.jpg" alt="Aba de Receitas Salvas" width="250" />
+<img src="./assets/Screenshot_20261216_172000_Geladeira%20Michelin.jpg" alt="Aba Minha Conta" width="250" />
 
 3. Adicionando Ingredientes e Buscando Receitas
     Na aba Buscar, digite um ingrediente por vez em portugues (ex.: frango, batata) e toque no botao + Add. Os ingredientes adicionados aparecem como etiquetas logo abaixo (com icone de lixeira para remover, se necessario). Quando terminar, toque em Buscar Receitas.
@@ -48,8 +47,8 @@ Para rodar o aplicativo localmente no seu dispositivo
     O aplicativo faz a busca e exibe os resultados encontrados (inclusive compatibilidades parciais, traduzindo os termos automaticamente para a API). Basta tocar em uma receita para abri-la.
 
 <!-- 3. Adicionando Ingredientes e Buscando Receitas -->
-![Adicionando Ingredientes](./assets/Screenshot_20261216_172012_Geladeira%20Michelin.jpg)
-![Resultados da Busca](./assets/Screenshot_20261216_172019_Geladeira%20Michelin.jpg)
+<img src="./assets/Screenshot_20261216_172012_Geladeira%20Michelin.jpg" alt="Adicionando Ingredientes" width="250" />
+<img src="./assets/Screenshot_20261216_172019_Geladeira%20Michelin.jpg" alt="Resultados da Busca" width="250" />
 
 4. Visualizacao da Receita, Narracao e Timer
     Ao selecionar uma receita, ela e traduzida e exibida com foto, titulo e duas funcoes praticas de cozinha:
@@ -62,13 +61,13 @@ Para rodar o aplicativo localmente no seu dispositivo
     Role a tela para acompanhar todo o Modo de Preparo detalhado em portugues.
 
 <!-- 4. Visualização da Receita, Narração e Timer -->
-![Detalhes da Receita e Timer](./assets/Screenshot_20261216_172040_Geladeira%20Michelin.jpg)
-![Modo de Preparo](./assets/Screenshot_20261216_172045_Geladeira%20Michelin.jpg)
+<img src="./assets/Screenshot_20261216_172040_Geladeira%20Michelin.jpg" alt="Detalhes da Receita e Timer" width="250" />
+<img src="./assets/Screenshot_20261216_172045_Geladeira%20Michelin.jpg" alt="Modo de Preparo" width="250" />
 
 5. Salvando e Acessando Receitas Favoritas
     Ao tocar em Salvar, o aplicativo exibe um alerta confirmando que a receita foi adicionada com sucesso.
     Depois, basta retornar a aba Salvas para encontrar a nova receita listada e pronta para ser aberta e narrada a qualquer momento.
    
 <!-- 5. Salvando e Acessando Receitas Favoritas -->
-![Confirmação de Receita Salva](./assets/Screenshot_20261216_172054_Geladeira%20Michelin.jpg)
-![Lista Atualizada de Receitas Salvas](./assets/Screenshot_20261216_172058_Geladeira%20Michelin.jpg)
+<img src="./assets/Screenshot_20261216_172054_Geladeira%20Michelin.jpg" alt="Confirmação de Receita Salva" width="250" />
+<img src="./assets/Screenshot_20261216_172058_Geladeira%20Michelin.jpg" alt="Lista Atualizada de Receitas Salvas" width="250" />
