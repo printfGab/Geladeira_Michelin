@@ -90,3 +90,25 @@ Tela de Login<img src="./assets/Screenshot_20261216_171943_Geladeira%20Michelin.
 
     Backend / Banco de Dados 
     Supabase (./supabase): utilizado para cadastro, login, atualizacao e exclusao de contas na tabela usuario, alem de persistir e vincular receitas salvas nas tabelas receita e usuario_receita.
+
+
+# Tecnologias Utilizadas
+
+    Framework, Linguagem e Ambiente
+    ​JavaScript (ES6+) e React (useState, useEffect)
+    ​React Native e Expo (incluindo EAS Build para geracao do APK)
+    ​Node.js / npm (gerenciamento de pacotes e execucao do projeto)  
+    ​Backend, Banco de Dados e APIs Externas
+    ​Supabase (./supabase): backend e banco de dados relacional para autenticacao/contas e persistencia nas tabelas usuario, receita e usuario_receita
+    ​TheMealDB API (themealdb.com): busca e consulta de receitas por ingredientes (filter.php) e detalhes do prato (lookup.php)
+    ​MyMemory Translation API (api.mymemory.translated.net): traducao de ingredientes (pt|en) e de titulos, categorias e modos de preparo (en|pt)  
+    ​Bibliotecas e Recursos Nativos (Expo e React Native)
+    ​expo-local-authentication: autenticacao por biometria do dispositivo
+    ​expo-speech: narracao do modo de preparo em voz alta (pt-BR)
+    ​expo-notifications: permissoes e alertas de notificacao local ao fim do timer de cozinha
+    ​@react-native-async-storage/async-storage: armazenamento local do nome de usuario (@usuario_salvo) para agilizar o login biometrico
+    ​Componentes e APIs do React Native: StyleSheet, View, Text, TextInput, Pressable, Image, ScrollView, ActivityIndicator, Alert, KeyboardAvoidingView e Platform  
+    ​Ferramentas de Desenvolvimento, Controle de Versao e Documentacao
+    ​Visual Studio Code (VS Code) e terminal integrado
+    ​Git e GitHub (controle de versao, commits, push/pull e hospedagem do repositorio)
+    ​Markdown (README.md) para documentacao do projeto
